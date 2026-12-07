@@ -1,0 +1,413 @@
+{
+  "title": "Deep Freezer Inventory",
+  "status": "corrected master list",
+  "categories": [
+    {
+      "category": "Beef",
+      "items": [
+        {
+          "name": "Ground beef, 93/7",
+          "size": "5 one-pound or approximately one-pound packages; 1 half-pound package",
+          "quantity": 6
+        },
+        {
+          "name": "Ground beef, 85/15",
+          "size": "5 one-pound packages; 7 half-pound packages; 1 additional package, weight not stated",
+          "quantity": 13
+        },
+        {
+          "name": "Ground beef, 80/20",
+          "size": "2 half-pound packages",
+          "quantity": 2
+        },
+        {
+          "name": "Chuck roast",
+          "size": "2",
+          "quantity": 2
+        },
+        {
+          "name": "Large beef soup bone",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Corned beef brisket",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "London Broil beef steaks",
+          "size": "4 packages",
+          "quantity": 4
+        },
+        {
+          "name": "Thin beef steaks",
+          "size": "5 packages",
+          "quantity": 5
+        },
+        {
+          "name": "T-bone steak",
+          "size": "1 large steak",
+          "quantity": 1
+        },
+        {
+          "name": "Sirloin tip beef roast",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Beef stew meat",
+          "size": "1 package",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "category": "Pork, Ham, Bacon, and Sausage",
+      "items": [
+        {
+          "name": "Pork chops",
+          "size": "6 packages, including 1 large package",
+          "quantity": 6
+        },
+        {
+          "name": "Smoked pork butt",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Ham steak",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Ham bone",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Pork tenderloin",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Pork cutlets",
+          "size": "1 bag",
+          "quantity": 1
+        },
+        {
+          "name": "Small pork roasts",
+          "size": "2",
+          "quantity": 2
+        },
+        {
+          "name": "Small ham slices",
+          "size": "3",
+          "quantity": 3
+        },
+        {
+          "name": "Chopped ham",
+          "size": "1 small package",
+          "quantity": 1
+        },
+        {
+          "name": "Ham balls",
+          "size": "2 packages/batches",
+          "quantity": 2
+        },
+        {
+          "name": "Bacon",
+          "size": "12 packages",
+          "quantity": 12
+        },
+        {
+          "name": "Hot Italian sausage",
+          "size": "10 one-pound packages",
+          "quantity": 10
+        },
+        {
+          "name": "Sonnenberg Italian sausage in casings",
+          "size": "10 packages",
+          "quantity": 10
+        },
+        {
+          "name": "Regular pork sausage",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Polish sausage",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Corned beef bratwurst",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "German bratwurst",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Summer sausage",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Jimmy Dean's pork sausage balls",
+          "size": "1 ziplock bag",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "category": "Chicken and Turkey",
+      "items": [
+        {
+          "name": "Chicken thighs",
+          "size": "2 packages",
+          "quantity": 2
+        },
+        {
+          "name": "Cut-up chicken legs and thighs",
+          "size": "2 packages",
+          "quantity": 2
+        },
+        {
+          "name": "Chicken breasts",
+          "size": "6 regular packages, plus 1 ziplock bag containing 3 small chicken breasts",
+          "quantity": 7
+        },
+        {
+          "name": "Chicken strips",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Crispy chicken strips",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Turkey tenderloin",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Turkey drums and thigh",
+          "size": "1 package containing 2 turkey drumsticks and 1 turkey thigh",
+          "quantity": 1
+        },
+        {
+          "name": "Turkey or chicken pieces for soup",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Shredded turkey slices for lunch",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Turkey and gravy frozen mixture",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "pork",
+          "size": "0",
+          "quantity": 0
+        },
+        {
+          "name": "legs and thighs",
+          "size": "",
+          "quantity": 0
+        }
+      ]
+    },
+    {
+      "category": "Fish",
+      "items": [
+        {
+          "name": "Tilapia",
+          "size": "2",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "category": "Prepared Meals, Soups, and Leftovers",
+      "items": [
+        {
+          "name": "Prepared turkey dinners",
+          "size": "2",
+          "quantity": 2
+        },
+        {
+          "name": "Large beef vegetable soup",
+          "size": "1 container",
+          "quantity": 1
+        },
+        {
+          "name": "Turkey rice soup for two",
+          "size": "3 containers/entries",
+          "quantity": 3
+        },
+        {
+          "name": "Chile for two",
+          "size": "1 container",
+          "quantity": 1
+        },
+        {
+          "name": "Pork and prunes for two",
+          "size": "2 packages",
+          "quantity": 2
+        },
+        {
+          "name": "Beef burrito mix",
+          "size": "2 packages",
+          "quantity": 2
+        },
+        {
+          "name": "Meatballs for two",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Pea soup for dinner",
+          "size": "1 container",
+          "quantity": 1
+        },
+        {
+          "name": "Sweet-and-sour pork dinner for two",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Bean soup for one",
+          "size": "1 container",
+          "quantity": 1
+        },
+        {
+          "name": "Bean soup for two",
+          "size": "1 container",
+          "quantity": 1
+        },
+        {
+          "name": "Lasagna soup",
+          "size": "2 containers/entries",
+          "quantity": 2
+        },
+        {
+          "name": "Zuppa Toscana",
+          "size": "1 lunch portion",
+          "quantity": 1
+        },
+        {
+          "name": "Beef enchiladas",
+          "size": "2",
+          "quantity": 2
+        },
+        {
+          "name": "Italian-style meatballs, store-bought",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Ravioli soup for two",
+          "size": "2 containers",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "category": "Vegetables and Sauces",
+      "items": [
+        {
+          "name": "Shredded zucchini",
+          "size": "6 bags/packages",
+          "quantity": 6
+        },
+        {
+          "name": "Broccoli florets",
+          "size": "1 ziplock bag",
+          "quantity": 1
+        },
+        {
+          "name": "Green beans",
+          "size": "1 ziplock bag",
+          "quantity": 1
+        },
+        {
+          "name": "Tomatoes",
+          "size": "3 packages/items",
+          "quantity": 3
+        },
+        {
+          "name": "Roasted tomatoes",
+          "size": "1 package",
+          "quantity": 1
+        },
+        {
+          "name": "Beets",
+          "size": "1 item/package",
+          "quantity": 1
+        },
+        {
+          "name": "Rao's sauce",
+          "size": "1 jar",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "category": "Bread, Dough, and Baked Goods",
+      "items": [
+        {
+          "name": "Pizza dough",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Fruitcake",
+          "size": "1",
+          "quantity": 1
+        },
+        {
+          "name": "Small zucchini bread",
+          "size": "2 loaves",
+          "quantity": 2
+        },
+        {
+          "name": "Large zucchini bread",
+          "size": "1 loaf",
+          "quantity": 1
+        },
+        {
+          "name": "German stollen bread",
+          "size": "6 large and 1 small",
+          "quantity": 7
+        }
+      ]
+    },
+    {
+      "category": "Other",
+      "items": [
+        {
+          "name": "Salami",
+          "size": "1 package",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "category": "0",
+      "items": []
+    }
+  ],
+  "notes": [
+    "Lemon-and-herb ricotta was excluded because it was identified for disposal rather than storage."
+  ]
+}

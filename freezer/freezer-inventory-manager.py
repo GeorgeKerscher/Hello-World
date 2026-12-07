@@ -64,7 +64,7 @@ def choose_item(category):
         return None
     print(f"\nItems in {category['category']}:")
     for i, item in enumerate(items, 1):
-        print(f"  {i}. {item['item']} - {item.get('quantity_description', '')}")
+        print(f"  {i}. {item['name']} - {item.get('size', '')} (quantity: {item.get('quantity', 0)})")
     print("  0. Cancel")
     while True:
         raw = input("Choose an item number: ").strip()
@@ -127,10 +127,25 @@ def add_item(data):
     if not name:
         print("No item added.")
         return False
-    qty = input("Quantity or description (for example, '3 packages' or '1 ziplock bag'): ").strip()
-    cat.setdefault("items", []).append({"item": name, "quantity_description": qty})
+    size = input("Item size or description: ").strip()
+    quantity = input_quantity("Quantity: ")
+    cat.setdefault("items", []).append({"name": name, "size": size, "quantity": quantity})
     print(f"Added {name} to {cat['category']}.")
     return True
+
+
+def input_quantity(prompt, allow_blank=False):
+    while True:
+        raw = input(prompt).strip()
+        if allow_blank and not raw:
+            return None
+        try:
+            quantity = int(raw)
+            if quantity >= 0:
+                return quantity
+        except ValueError:
+            pass
+        print("Please enter a non-negative whole number.")
 
 
 def modify_item(data):
@@ -140,17 +155,22 @@ def modify_item(data):
     item = choose_item(cat)
     if not item:
         return False
-    print(f"Current item: {item['item']}")
-    print(f"Current quantity: {item.get('quantity_description', '')}")
+    print(f"Current item: {item['name']}")
+    print(f"Current size: {item.get('size', '')}")
+    print(f"Current quantity: {item.get('quantity', 0)}")
     print("Press Enter to leave a field unchanged.")
     new_name = input("New item name: ").strip()
-    new_qty = input("New quantity or description: ").strip()
+    new_size = input("New size or description: ").strip()
+    new_quantity = input_quantity("New quantity: ", allow_blank=True)
     changed = False
     if new_name:
-        item["item"] = new_name
+        item["name"] = new_name
         changed = True
-    if new_qty:
-        item["quantity_description"] = new_qty
+    if new_size:
+        item["size"] = new_size
+        changed = True
+    if new_quantity is not None:
+        item["quantity"] = new_quantity
         changed = True
     print("Item updated." if changed else "No change made.")
     return changed
@@ -163,7 +183,7 @@ def remove_item(data):
     item = choose_item(cat)
     if not item:
         return False
-    answer = input(f"Delete '{item['item']}'? Type YES to confirm: ").strip()
+    answer = input(f"Delete '{item['name']}'? Type YES to confirm: ").strip()
     if answer != "YES":
         print("Item not removed.")
         return False
@@ -179,7 +199,7 @@ def list_inventory(data):
         print(f"\n{cat['category']}")
         print("-" * len(cat["category"]))
         for item in cat.get("items", []):
-            print(f"{item['item']}: {item.get('quantity_description', '')}")
+            print(f"{item['name']}: {item.get('size', '')} (quantity: {item.get('quantity', 0)})")
 
 
 def create_report(data, path=REPORT_FILE):
@@ -187,7 +207,7 @@ def create_report(data, path=REPORT_FILE):
     for cat in data["categories"]:
         lines.extend([cat["category"], "-" * len(cat["category"])])
         for item in cat.get("items", []):
-            lines.append(f"{item['item']}: {item.get('quantity_description', '')}")
+            lines.append(f"{item['name']}: {item.get('size', '')} (quantity: {item.get('quantity', 0)})")
         lines.append("")
     notes = data.get("notes", [])
     if notes:
@@ -212,7 +232,7 @@ def main():
         print("\nFREEZER INVENTORY MANAGER")
         print("1. View inventory")
         print("2. Add item")
-        print("3. Change item name or quantity")
+        print("3. Change item name, size, or quantity")
         print("4. Remove item")
         print("5. Add category")
         print("6. Rename category")

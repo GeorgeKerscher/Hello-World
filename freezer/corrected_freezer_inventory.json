@@ -6,48 +6,59 @@
       "category": "Beef",
       "items": [
         {
-          "item": "Ground beef, 93/7",
-          "quantity_description": "5 one-pound or approximately one-pound packages; 1 half-pound package"
+          "name": "Ground beef, 93/7",
+          "size": "5 one-pound or approximately one-pound packages; 1 half-pound package",
+          "quantity": 6
         },
         {
-          "item": "Ground beef, 85/15",
-          "quantity_description": "5 one-pound packages; 7 half-pound packages; 1 additional package, weight not stated"
+          "name": "Ground beef, 85/15",
+          "size": "5 one-pound packages; 7 half-pound packages; 1 additional package, weight not stated",
+          "quantity": 13
         },
         {
-          "item": "Ground beef, 80/20",
-          "quantity_description": "2 half-pound packages"
+          "name": "Ground beef, 80/20",
+          "size": "2 half-pound packages",
+          "quantity": 2
         },
         {
-          "item": "Chuck roast",
-          "quantity_description": "2"
+          "name": "Chuck roast",
+          "size": "2",
+          "quantity": 2
         },
         {
-          "item": "Large beef soup bone",
-          "quantity_description": "1"
+          "name": "Large beef soup bone",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Corned beef brisket",
-          "quantity_description": "1"
+          "name": "Corned beef brisket",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "London Broil beef steaks",
-          "quantity_description": "4 packages"
+          "name": "London Broil beef steaks",
+          "size": "4 packages",
+          "quantity": 4
         },
         {
-          "item": "Thin beef steaks",
-          "quantity_description": "5 packages"
+          "name": "Thin beef steaks",
+          "size": "5 packages",
+          "quantity": 5
         },
         {
-          "item": "T-bone steak",
-          "quantity_description": "1 large steak"
+          "name": "T-bone steak",
+          "size": "1 large steak",
+          "quantity": 1
         },
         {
-          "item": "Sirloin tip beef roast",
-          "quantity_description": "1"
+          "name": "Sirloin tip beef roast",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Beef stew meat",
-          "quantity_description": "1 package"
+          "name": "Beef stew meat",
+          "size": "1 package",
+          "quantity": 1
         }
       ]
     },
@@ -55,80 +66,99 @@
       "category": "Pork, Ham, Bacon, and Sausage",
       "items": [
         {
-          "item": "Pork chops",
-          "quantity_description": "6 packages, including 1 large package"
+          "name": "Pork chops",
+          "size": "6 packages, including 1 large package",
+          "quantity": 6
         },
         {
-          "item": "Smoked pork butt",
-          "quantity_description": "1"
+          "name": "Smoked pork butt",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Ham steak",
-          "quantity_description": "1"
+          "name": "Ham steak",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Ham bone",
-          "quantity_description": "1"
+          "name": "Ham bone",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Pork tenderloin",
-          "quantity_description": "1"
+          "name": "Pork tenderloin",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Pork cutlets",
-          "quantity_description": "1 bag"
+          "name": "Pork cutlets",
+          "size": "1 bag",
+          "quantity": 1
         },
         {
-          "item": "Small pork roasts",
-          "quantity_description": "2"
+          "name": "Small pork roasts",
+          "size": "2",
+          "quantity": 2
         },
         {
-          "item": "Small ham slices",
-          "quantity_description": "3"
+          "name": "Small ham slices",
+          "size": "3",
+          "quantity": 3
         },
         {
-          "item": "Chopped ham",
-          "quantity_description": "1 small package"
+          "name": "Chopped ham",
+          "size": "1 small package",
+          "quantity": 1
         },
         {
-          "item": "Ham balls",
-          "quantity_description": "2 packages/batches"
+          "name": "Ham balls",
+          "size": "2 packages/batches",
+          "quantity": 2
         },
         {
-          "item": "Bacon",
-          "quantity_description": "12 packages"
+          "name": "Bacon",
+          "size": "12 packages",
+          "quantity": 12
         },
         {
-          "item": "Hot Italian sausage",
-          "quantity_description": "10 one-pound packages"
+          "name": "Hot Italian sausage",
+          "size": "10 one-pound packages",
+          "quantity": 10
         },
         {
-          "item": "Sonnenberg Italian sausage in casings",
-          "quantity_description": "10 packages"
+          "name": "Sonnenberg Italian sausage in casings",
+          "size": "10 packages",
+          "quantity": 10
         },
         {
-          "item": "Regular pork sausage",
-          "quantity_description": "1 package"
+          "name": "Regular pork sausage",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Polish sausage",
-          "quantity_description": "1 package"
+          "name": "Polish sausage",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Corned beef bratwurst",
-          "quantity_description": "1 package"
+          "name": "Corned beef bratwurst",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "German bratwurst",
-          "quantity_description": "1 package"
+          "name": "German bratwurst",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Summer sausage",
-          "quantity_description": "1"
+          "name": "Summer sausage",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Jimmy Dean's pork sausage balls",
-          "quantity_description": "1 ziplock bag"
+          "name": "Jimmy Dean's pork sausage balls",
+          "size": "1 ziplock bag",
+          "quantity": 1
         }
       ]
     },
@@ -136,52 +166,64 @@
       "category": "Chicken and Turkey",
       "items": [
         {
-          "item": "Chicken thighs",
-          "quantity_description": "2 packages"
+          "name": "Chicken thighs",
+          "size": "2 packages",
+          "quantity": 2
         },
         {
-          "item": "Cut-up chicken legs and thighs",
-          "quantity_description": "2 packages"
+          "name": "Cut-up chicken legs and thighs",
+          "size": "2 packages",
+          "quantity": 2
         },
         {
-          "item": "Chicken breasts",
-          "quantity_description": "6 regular packages, plus 1 ziplock bag containing 3 small chicken breasts"
+          "name": "Chicken breasts",
+          "size": "6 regular packages, plus 1 ziplock bag containing 3 small chicken breasts",
+          "quantity": 7
         },
         {
-          "item": "Chicken strips",
-          "quantity_description": "1 package"
+          "name": "Chicken strips",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Crispy chicken strips",
-          "quantity_description": "1 package"
+          "name": "Crispy chicken strips",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Turkey tenderloin",
-          "quantity_description": "1"
+          "name": "Turkey tenderloin",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Turkey drums and thigh",
-          "quantity_description": "1 package containing 2 turkey drumsticks and 1 turkey thigh"
+          "name": "Turkey drums and thigh",
+          "size": "1 package containing 2 turkey drumsticks and 1 turkey thigh",
+          "quantity": 1
         },
         {
-          "item": "Turkey or chicken pieces for soup",
-          "quantity_description": "1 package"
+          "name": "Turkey or chicken pieces for soup",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Shredded turkey slices for lunch",
-          "quantity_description": "1 package"
+          "name": "Shredded turkey slices for lunch",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Turkey and gravy frozen mixture",
-          "quantity_description": "1 package"
+          "name": "Turkey and gravy frozen mixture",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "pork",
-          "quantity_description": "0"
+          "name": "pork",
+          "size": "0",
+          "quantity": 0
         },
         {
-          "item": "legs and thighs",
-          "quantity_description": ""
+          "name": "legs and thighs",
+          "size": "",
+          "quantity": 0
         }
       ]
     },
@@ -189,8 +231,9 @@
       "category": "Fish",
       "items": [
         {
-          "item": "Tilapia",
-          "quantity_description": "2"
+          "name": "Tilapia",
+          "size": "2",
+          "quantity": 2
         }
       ]
     },
@@ -198,68 +241,84 @@
       "category": "Prepared Meals, Soups, and Leftovers",
       "items": [
         {
-          "item": "Prepared turkey dinners",
-          "quantity_description": "2"
+          "name": "Prepared turkey dinners",
+          "size": "2",
+          "quantity": 2
         },
         {
-          "item": "Large beef vegetable soup",
-          "quantity_description": "1 container"
+          "name": "Large beef vegetable soup",
+          "size": "1 container",
+          "quantity": 1
         },
         {
-          "item": "Turkey rice soup for two",
-          "quantity_description": "3 containers/entries"
+          "name": "Turkey rice soup for two",
+          "size": "3 containers/entries",
+          "quantity": 3
         },
         {
-          "item": "Chile for two",
-          "quantity_description": "1 container"
+          "name": "Chile for two",
+          "size": "1 container",
+          "quantity": 1
         },
         {
-          "item": "Pork and prunes for two",
-          "quantity_description": "2 packages"
+          "name": "Pork and prunes for two",
+          "size": "2 packages",
+          "quantity": 2
         },
         {
-          "item": "Beef burrito mix",
-          "quantity_description": "2 packages"
+          "name": "Beef burrito mix",
+          "size": "2 packages",
+          "quantity": 2
         },
         {
-          "item": "Meatballs for two",
-          "quantity_description": "1 package"
+          "name": "Meatballs for two",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Pea soup for dinner",
-          "quantity_description": "1 container"
+          "name": "Pea soup for dinner",
+          "size": "1 container",
+          "quantity": 1
         },
         {
-          "item": "Sweet-and-sour pork dinner for two",
-          "quantity_description": "1"
+          "name": "Sweet-and-sour pork dinner for two",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Bean soup for one",
-          "quantity_description": "1 container"
+          "name": "Bean soup for one",
+          "size": "1 container",
+          "quantity": 1
         },
         {
-          "item": "Bean soup for two",
-          "quantity_description": "1 container"
+          "name": "Bean soup for two",
+          "size": "1 container",
+          "quantity": 1
         },
         {
-          "item": "Lasagna soup",
-          "quantity_description": "2 containers/entries"
+          "name": "Lasagna soup",
+          "size": "2 containers/entries",
+          "quantity": 2
         },
         {
-          "item": "Zuppa Toscana",
-          "quantity_description": "1 lunch portion"
+          "name": "Zuppa Toscana",
+          "size": "1 lunch portion",
+          "quantity": 1
         },
         {
-          "item": "Beef enchiladas",
-          "quantity_description": "2"
+          "name": "Beef enchiladas",
+          "size": "2",
+          "quantity": 2
         },
         {
-          "item": "Italian-style meatballs, store-bought",
-          "quantity_description": "1 package"
+          "name": "Italian-style meatballs, store-bought",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Ravioli soup for two",
-          "quantity_description": "2 containers"
+          "name": "Ravioli soup for two",
+          "size": "2 containers",
+          "quantity": 2
         }
       ]
     },
@@ -267,32 +326,39 @@
       "category": "Vegetables and Sauces",
       "items": [
         {
-          "item": "Shredded zucchini",
-          "quantity_description": "6 bags/packages"
+          "name": "Shredded zucchini",
+          "size": "6 bags/packages",
+          "quantity": 6
         },
         {
-          "item": "Broccoli florets",
-          "quantity_description": "1 ziplock bag"
+          "name": "Broccoli florets",
+          "size": "1 ziplock bag",
+          "quantity": 1
         },
         {
-          "item": "Green beans",
-          "quantity_description": "1 ziplock bag"
+          "name": "Green beans",
+          "size": "1 ziplock bag",
+          "quantity": 1
         },
         {
-          "item": "Tomatoes",
-          "quantity_description": "3 packages/items"
+          "name": "Tomatoes",
+          "size": "3 packages/items",
+          "quantity": 3
         },
         {
-          "item": "Roasted tomatoes",
-          "quantity_description": "1 package"
+          "name": "Roasted tomatoes",
+          "size": "1 package",
+          "quantity": 1
         },
         {
-          "item": "Beets",
-          "quantity_description": "1 item/package"
+          "name": "Beets",
+          "size": "1 item/package",
+          "quantity": 1
         },
         {
-          "item": "Rao's sauce",
-          "quantity_description": "1 jar"
+          "name": "Rao's sauce",
+          "size": "1 jar",
+          "quantity": 1
         }
       ]
     },
@@ -300,24 +366,29 @@
       "category": "Bread, Dough, and Baked Goods",
       "items": [
         {
-          "item": "Pizza dough",
-          "quantity_description": "1"
+          "name": "Pizza dough",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Fruitcake",
-          "quantity_description": "1"
+          "name": "Fruitcake",
+          "size": "1",
+          "quantity": 1
         },
         {
-          "item": "Small zucchini bread",
-          "quantity_description": "2 loaves"
+          "name": "Small zucchini bread",
+          "size": "2 loaves",
+          "quantity": 2
         },
         {
-          "item": "Large zucchini bread",
-          "quantity_description": "1 loaf"
+          "name": "Large zucchini bread",
+          "size": "1 loaf",
+          "quantity": 1
         },
         {
-          "item": "German stollen bread",
-          "quantity_description": "6 large and 1 small"
+          "name": "German stollen bread",
+          "size": "6 large and 1 small",
+          "quantity": 7
         }
       ]
     },
@@ -325,10 +396,15 @@
       "category": "Other",
       "items": [
         {
-          "item": "Salami",
-          "quantity_description": "1 package"
+          "name": "Salami",
+          "size": "1 package",
+          "quantity": 1
         }
       ]
+    },
+    {
+      "category": "0",
+      "items": []
     }
   ],
   "notes": [

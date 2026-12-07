@@ -6,6 +6,7 @@ A plain-text report can be generated for printing.
 """
 
 import json
+import re
 import shutil
 from datetime import datetime
 from pathlib import Path
@@ -19,10 +20,35 @@ def load_inventory(path=DEFAULT_FILE):
         raise FileNotFoundError(f"Inventory file not found: {path}")
     with path.open("r", encoding="utf-8") as f:
         data = json.load(f)
+    migrated = False
+    for category in data.get("categories", []):
+        for item in category.get("items", []):
+            if "name" not in item and "item" in item:
+                item["name"] = item.pop("item")
+                migrated = True
+            if "size" not in item and "quantity_description" in item:
+                item["size"] = item.pop("quantity_description")
+                migrated = True
+            if "quantity" not in item:
+                size = item.get("size", "")
+                if re.fullmatch(r"\d+\s+large\s+and\s+\d+\s+small", size):
+                    quantity = sum(map(int, re.findall(r"\d+", size)))
+                else:
+                    groups = re.split(r";\s*|,\s*plus\s+", size)
+                    quantity = sum(
+                        int(match.group(1))
+                        for group in groups
+                        if (match := re.match(r"\s*(\d+)", group))
+                    )
+                item["quantity"] = quantity
+                migrated = True
     data.setdefault("title", "Deep Freezer Inventory")
     data.setdefault("status", "working inventory")
     data.setdefault("categories", [])
     data.setdefault("notes", [])
+    if migrated:
+        with path.open("w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
     return data
 
 

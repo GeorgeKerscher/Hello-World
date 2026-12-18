@@ -3,54 +3,53 @@ Deep Freezer Inventory
 
 Beef
 ----
-Ground beef, 93/7: 5 one-pound or approximately one-pound packages; 1 half-pound package (quantity: 6)
-Ground beef, 85/15: 5 one-pound packages; 7 half-pound packages; 1 additional package, weight not stated (quantity: 13)
-Ground beef, 80/20: 2 half-pound packages (quantity: 2)
-Chuck roast: 2 (quantity: 2)
-Large beef soup bone: 1 (quantity: 1)
-Corned beef brisket: 1 (quantity: 1)
-London Broil beef steaks: 4 packages (quantity: 4)
-Thin beef steaks: 5 packages (quantity: 5)
-T-bone steak: 1 large steak (quantity: 1)
-Sirloin tip beef roast: 1 (quantity: 1)
-Beef stew meat: 1 package (quantity: 1)
+Ground Beef 93/7: 1 lb. (quantity: 5)
+Ground beef 93/7: ½ lb. (quantity: 1)
+Ground beef 85/15: 1 lb. (quantity: 5)
+Ground beef 85/15: ½ lb. (quantity: 8)
+Ground beef, 80/20: ½  lbs. (quantity: 2)
+Chuck roast: 3 lb. (quantity: 2)
+beef soup bone: large (quantity: 1)
+Corned beef brisket: 3 lb. (quantity: 1)
+London Broil beef steaks: 1 lb. (quantity: 4)
+Thin beef steaks: 12 oz. (quantity: 5)
+T-bone steak: large (quantity: 1)
+Sirloin tip beef roast: 3 lb. (quantity: 1)
+Beef stew meat: 1 lb. (quantity: 1)
 
 Pork, Ham, Bacon, and Sausage
 -----------------------------
-Pork chops: 6 packages, including 1 large package (quantity: 6)
-Smoked pork butt: 1 (quantity: 1)
-Ham steak: 1 (quantity: 1)
-Ham bone: 1 (quantity: 1)
-Pork tenderloin: 1 (quantity: 1)
+Pork chops: 2 lb. (quantity: 6)
+Smoked pork butt: 3 lb. (quantity: 1)
+Ham steak:  lb.1 (quantity: 1)
+Ham bone: large (quantity: 1)
+Pork tenderloin: 2.5 lbs. (quantity: 1)
 Pork cutlets: 1 bag (quantity: 1)
-Small pork roasts: 2 (quantity: 2)
-Small ham slices: 3 (quantity: 3)
-Chopped ham: 1 small package (quantity: 1)
-Ham balls: 2 packages/batches (quantity: 2)
-Bacon: 12 packages (quantity: 12)
-Hot Italian sausage: 10 one-pound packages (quantity: 10)
-Sonnenberg Italian sausage in casings: 10 packages (quantity: 10)
-Regular pork sausage: 1 package (quantity: 1)
-Polish sausage: 1 package (quantity: 1)
-Corned beef bratwurst: 1 package (quantity: 1)
-German bratwurst: 1 package (quantity: 1)
-Summer sausage: 1 (quantity: 1)
-Jimmy Dean's pork sausage balls: 1 ziplock bag (quantity: 1)
+Small pork roasts: 2 lbs. (quantity: 2)
+Small ham slices: ½  lbs. (quantity: 3)
+Chopped ham: ½  lbs. (quantity: 1)
+Ham balls: 2 lbs. (quantity: 2)
+Bacon: 12 oz. (quantity: 12)
+Hot Italian sausage: 1 lb. (quantity: 10)
+Sonnenberg Italian sausage in casings: 12 oz. (quantity: 10)
+Regular pork sausage: 1 lb. (quantity: 1)
+Polish sausage: 1 ½  lb. (quantity: 1)
+Corned beef bratwurst: 1 lb. (quantity: 1)
+German bratwurst: 1 lb. (quantity: 1)
+Summer sausage: 2 lb. (quantity: 1)
+Jimmy Dean's pork sausage balls: bag (quantity: 1)
+Sliced ham: 4 oz. packages (quantity: 6)
 
 Chicken and Turkey
 ------------------
-Chicken thighs: 2 packages (quantity: 2)
-Cut-up chicken legs and thighs: 2 packages (quantity: 2)
-Chicken breasts: 6 regular packages, plus 1 ziplock bag containing 3 small chicken breasts (quantity: 7)
-Chicken strips: 1 package (quantity: 1)
+Chicken thighs: 3 thighs (quantity: 2)
+chicken legs and thighs: 2 legs and 2 thighs (quantity: 2)
+Chicken breasts: 1 ½  lb. (quantity: 7)
 Crispy chicken strips: 1 package (quantity: 1)
-Turkey tenderloin: 1 (quantity: 1)
-Turkey drums and thigh: 1 package containing 2 turkey drumsticks and 1 turkey thigh (quantity: 1)
-Turkey or chicken pieces for soup: 1 package (quantity: 1)
-Shredded turkey slices for lunch: 1 package (quantity: 1)
-Turkey and gravy frozen mixture: 1 package (quantity: 1)
-pork: 0 (quantity: 0)
-legs and thighs:  (quantity: 0)
+Turkey tenderloin: 2 lb. (quantity: 1)
+Turkey drums and thigh: 2 turkey drumsticks and 1 turkey thigh (quantity: 1)
+Turkey or chicken pieces for soup: large (quantity: 1)
+Turkey and gravy frozen mixture: medium (quantity: 1)
 
 Fish
 ----
@@ -58,44 +57,45 @@ Tilapia: 2 (quantity: 2)
 
 Prepared Meals, Soups, and Leftovers
 ------------------------------------
-Prepared turkey dinners: 2 (quantity: 2)
-Large beef vegetable soup: 1 container (quantity: 1)
-Turkey rice soup for two: 3 containers/entries (quantity: 3)
-Chile for two: 1 container (quantity: 1)
-Pork and prunes for two: 2 packages (quantity: 2)
-Beef burrito mix: 2 packages (quantity: 2)
-Meatballs for two: 1 package (quantity: 1)
-Pea soup for dinner: 1 container (quantity: 1)
-Sweet-and-sour pork dinner for two: 1 (quantity: 1)
-Bean soup for one: 1 container (quantity: 1)
-Bean soup for two: 1 container (quantity: 1)
-Lasagna soup: 2 containers/entries (quantity: 2)
-Zuppa Toscana: 1 lunch portion (quantity: 1)
-Beef enchiladas: 2 (quantity: 2)
+Prepared turkey dinners: full plate (quantity: 2)
+beef vegetable soup: large container (quantity: 1)
+Turkey rice soup: serves 2 (quantity: 3)
+Chile: serves 2 (quantity: 1)
+Pork and prunes :  serves 2 (quantity: 2)
+Beef burrito mix: serves 2 (quantity: 2)
+Meatballs: serves 2 (quantity: 1)
+Pea soup for dinner: serves 2 (quantity: 1)
+Sweet-and-sour pork dinner : serves 2 (quantity: 1)
+Bean soup: serves 1 (quantity: 1)
+Bean soup: serves 2 (quantity: 1)
+Lasagna soup: serves 2 (quantity: 2)
+Zuppa Toscana: serves 2 (quantity: 1)
+Beef enchiladas: serves 2 (quantity: 2)
 Italian-style meatballs, store-bought: 1 package (quantity: 1)
-Ravioli soup for two: 2 containers (quantity: 2)
+Ravioli soup: serves 2 (quantity: 2)
+Smoked Pulled Pork: 12 oz. (quantity: 2)
 
 Vegetables and Sauces
 ---------------------
-Shredded zucchini: 6 bags/packages (quantity: 6)
-Broccoli florets: 1 ziplock bag (quantity: 1)
-Green beans: 1 ziplock bag (quantity: 1)
-Tomatoes: 3 packages/items (quantity: 3)
-Roasted tomatoes: 1 package (quantity: 1)
-Beets: 1 item/package (quantity: 1)
+Shredded zucchini: 3 cups (quantity: 6)
+Broccoli florets: bag (quantity: 1)
+Green beans: bag (quantity: 1)
+Tomatoes: 1 quart (quantity: 3)
+Roasted tomatoes: 1 quart (quantity: 1)
+Beets: 1 lb (quantity: 1)
 Rao's sauce: 1 jar (quantity: 1)
 
 Bread, Dough, and Baked Goods
 -----------------------------
-Pizza dough: 1 (quantity: 1)
-Fruitcake: 1 (quantity: 1)
-Small zucchini bread: 2 loaves (quantity: 2)
-Large zucchini bread: 1 loaf (quantity: 1)
-German stollen bread: 6 large and 1 small (quantity: 7)
+Pizza dough: 13.5 oz. (quantity: 1)
+Fruitcake: small loaf (quantity: 1)
+Small zucchini bread: 12 oz. (quantity: 2)
+Large zucchini bread: 1.5 lb. (quantity: 1)
+German stollen bread: medium (quantity: 7)
 
 Other
 -----
-Salami: 1 package (quantity: 1)
+Salami: 1 lb. (quantity: 1)
 
 0
 -
@@ -104,4 +104,4 @@ Notes
 -----
 - Lemon-and-herb ricotta was excluded because it was identified for disposal rather than storage.
 
-Report generated: 2026-12-07 08:13
+Report generated: 2026-12-08 07:55

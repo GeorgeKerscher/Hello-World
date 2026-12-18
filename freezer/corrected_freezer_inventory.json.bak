@@ -6,59 +6,74 @@
       "category": "Beef",
       "items": [
         {
-          "name": "Ground beef, 93/7",
-          "size": "5 one-pound or approximately one-pound packages; 1 half-pound package",
-          "quantity": 6
+          "name": "Ground Beef 93/7",
+          "size": "1 lb.",
+          "quantity": 5
         },
         {
-          "name": "Ground beef, 85/15",
-          "size": "5 one-pound packages; 7 half-pound packages; 1 additional package, weight not stated",
-          "quantity": 13
+          "name": "Ground beef 93/7",
+          "size": "½ lb.",
+          "quantity": 1
+        },
+        {
+          "name": "Ground beef 85/15",
+          "size": "1 lb.",
+          "quantity": 5
+        },
+        {
+          "name": "Ground beef 85/15",
+          "size": "½ lb.",
+          "quantity": 8
         },
         {
           "name": "Ground beef, 80/20",
-          "size": "2 half-pound packages",
+          "size": "½  lbs.",
           "quantity": 2
         },
         {
           "name": "Chuck roast",
-          "size": "2",
-          "quantity": 2
+          "size": "3 lb.",
+          "quantity": 3
         },
         {
-          "name": "Large beef soup bone",
-          "size": "1",
+          "name": "beef soup bone",
+          "size": "large",
           "quantity": 1
         },
         {
           "name": "Corned beef brisket",
-          "size": "1",
+          "size": "3 lb.",
           "quantity": 1
         },
         {
           "name": "London Broil beef steaks",
-          "size": "4 packages",
+          "size": "1 lb.",
           "quantity": 4
         },
         {
           "name": "Thin beef steaks",
-          "size": "5 packages",
+          "size": "12 oz.",
           "quantity": 5
         },
         {
           "name": "T-bone steak",
-          "size": "1 large steak",
+          "size": "large",
           "quantity": 1
         },
         {
           "name": "Sirloin tip beef roast",
-          "size": "1",
+          "size": "3 lb.",
           "quantity": 1
         },
         {
           "name": "Beef stew meat",
-          "size": "1 package",
+          "size": "1 lb.",
           "quantity": 1
+        },
+        {
+          "name": "osso buco",
+          "size": "1.5 lb.",
+          "quantity": 3
         }
       ]
     },
@@ -67,27 +82,27 @@
       "items": [
         {
           "name": "Pork chops",
-          "size": "6 packages, including 1 large package",
+          "size": "2 lb.",
           "quantity": 6
         },
         {
           "name": "Smoked pork butt",
-          "size": "1",
+          "size": "3 lb.",
           "quantity": 1
         },
         {
           "name": "Ham steak",
-          "size": "1",
+          "size": " lb.1",
           "quantity": 1
         },
         {
           "name": "Ham bone",
-          "size": "1",
+          "size": "large",
           "quantity": 1
         },
         {
           "name": "Pork tenderloin",
-          "size": "1",
+          "size": "2.5 lbs.",
           "quantity": 1
         },
         {
@@ -97,68 +112,73 @@
         },
         {
           "name": "Small pork roasts",
-          "size": "2",
+          "size": "2 lbs.",
           "quantity": 2
         },
         {
           "name": "Small ham slices",
-          "size": "3",
+          "size": "½  lbs.",
           "quantity": 3
         },
         {
           "name": "Chopped ham",
-          "size": "1 small package",
+          "size": "½  lbs.",
           "quantity": 1
         },
         {
           "name": "Ham balls",
-          "size": "2 packages/batches",
+          "size": "2 lbs.",
           "quantity": 2
         },
         {
           "name": "Bacon",
-          "size": "12 packages",
+          "size": "12 oz.",
           "quantity": 12
         },
         {
           "name": "Hot Italian sausage",
-          "size": "10 one-pound packages",
-          "quantity": 10
+          "size": "1 lb.",
+          "quantity": 9
         },
         {
           "name": "Sonnenberg Italian sausage in casings",
-          "size": "10 packages",
+          "size": "12 oz.",
           "quantity": 10
         },
         {
           "name": "Regular pork sausage",
-          "size": "1 package",
+          "size": "1 lb.",
           "quantity": 1
         },
         {
           "name": "Polish sausage",
-          "size": "1 package",
+          "size": "1 ½  lb.",
           "quantity": 1
         },
         {
           "name": "Corned beef bratwurst",
-          "size": "1 package",
+          "size": "1 lb.",
           "quantity": 1
         },
         {
           "name": "German bratwurst",
-          "size": "1 package",
+          "size": "1 lb.",
           "quantity": 1
         },
         {
           "name": "Summer sausage",
-          "size": "1",
+          "size": "2 lb.",
           "quantity": 1
         },
         {
           "name": "Jimmy Dean's pork sausage balls",
-          "size": "1 ziplock bag",
+          "size": "bag",
           "quantity": 1
+        },
+        {
+          "name": "Sliced ham",
+          "size": "4 oz. packages",
+          "quantity": 6
         }
       ]
     },
@@ -167,23 +187,18 @@
       "items": [
         {
           "name": "Chicken thighs",
-          "size": "2 packages",
+          "size": "3 thighs",
           "quantity": 2
         },
         {
-          "name": "Cut-up chicken legs and thighs",
-          "size": "2 packages",
+          "name": "chicken legs and thighs",
+          "size": "2 legs and 2 thighs",
           "quantity": 2
         },
         {
           "name": "Chicken breasts",
-          "size": "6 regular packages, plus 1 ziplock bag containing 3 small chicken breasts",
+          "size": "1 ½  lb.",
           "quantity": 7
-        },
-        {
-          "name": "Chicken strips",
-          "size": "1 package",
-          "quantity": 1
         },
         {
           "name": "Crispy chicken strips",
@@ -192,38 +207,23 @@
         },
         {
           "name": "Turkey tenderloin",
-          "size": "1",
+          "size": "2 lb.",
           "quantity": 1
         },
         {
           "name": "Turkey drums and thigh",
-          "size": "1 package containing 2 turkey drumsticks and 1 turkey thigh",
+          "size": "2 turkey drumsticks and 1 turkey thigh",
           "quantity": 1
         },
         {
           "name": "Turkey or chicken pieces for soup",
-          "size": "1 package",
-          "quantity": 1
-        },
-        {
-          "name": "Shredded turkey slices for lunch",
-          "size": "1 package",
+          "size": "large",
           "quantity": 1
         },
         {
           "name": "Turkey and gravy frozen mixture",
-          "size": "1 package",
+          "size": "medium",
           "quantity": 1
-        },
-        {
-          "name": "pork",
-          "size": "0",
-          "quantity": 0
-        },
-        {
-          "name": "legs and thighs",
-          "size": "",
-          "quantity": 0
         }
       ]
     },
@@ -232,8 +232,8 @@
       "items": [
         {
           "name": "Tilapia",
-          "size": "2",
-          "quantity": 2
+          "size": "bag",
+          "quantity": 0
         }
       ]
     },
@@ -242,72 +242,72 @@
       "items": [
         {
           "name": "Prepared turkey dinners",
-          "size": "2",
+          "size": "full plate",
           "quantity": 2
         },
         {
-          "name": "Large beef vegetable soup",
-          "size": "1 container",
+          "name": "beef vegetable soup",
+          "size": "large container",
           "quantity": 1
         },
         {
-          "name": "Turkey rice soup for two",
-          "size": "3 containers/entries",
+          "name": "Turkey rice soup",
+          "size": "serves 2",
           "quantity": 3
         },
         {
-          "name": "Chile for two",
-          "size": "1 container",
+          "name": "Chile",
+          "size": "serves 2",
           "quantity": 1
         },
         {
-          "name": "Pork and prunes for two",
-          "size": "2 packages",
+          "name": "Pork and prunes ",
+          "size": " serves 2",
           "quantity": 2
         },
         {
           "name": "Beef burrito mix",
-          "size": "2 packages",
-          "quantity": 2
+          "size": "serves 2",
+          "quantity": 1
         },
         {
-          "name": "Meatballs for two",
-          "size": "1 package",
+          "name": "Meatballs",
+          "size": "serves 2",
           "quantity": 1
         },
         {
           "name": "Pea soup for dinner",
-          "size": "1 container",
+          "size": "serves 2",
           "quantity": 1
         },
         {
-          "name": "Sweet-and-sour pork dinner for two",
-          "size": "1",
+          "name": "Sweet-and-sour pork dinner ",
+          "size": "serves 2",
           "quantity": 1
         },
         {
-          "name": "Bean soup for one",
-          "size": "1 container",
+          "name": "Bean soup",
+          "size": "serves 1",
           "quantity": 1
         },
         {
-          "name": "Bean soup for two",
-          "size": "1 container",
+          "name": "Bean soup",
+          "size": "serves 2",
           "quantity": 1
         },
         {
           "name": "Lasagna soup",
-          "size": "2 containers/entries",
-          "quantity": 2
+          "size": "serves 2",
+          "quantity": 1
         },
         {
           "name": "Zuppa Toscana",
-          "size": "1 lunch portion",
+          "size": "serves 2",
           "quantity": 1
         },
         {
           "name": "Beef enchiladas",
-          "size": "2",
+          "size": "serves 2",
           "quantity": 2
         },
         {
@@ -316,9 +316,19 @@
           "quantity": 1
         },
         {
-          "name": "Ravioli soup for two",
-          "size": "2 containers",
+          "name": "Ravioli soup",
+          "size": "serves 2",
           "quantity": 2
+        },
+        {
+          "name": "Smoked Pulled Pork",
+          "size": "12 oz.",
+          "quantity": 2
+        },
+        {
+          "name": "Sweedish meatballs",
+          "size": "for two",
+          "quantity": 1
         }
       ]
     },
@@ -327,32 +337,32 @@
       "items": [
         {
           "name": "Shredded zucchini",
-          "size": "6 bags/packages",
+          "size": "3 cups",
           "quantity": 6
         },
         {
           "name": "Broccoli florets",
-          "size": "1 ziplock bag",
+          "size": "bag",
           "quantity": 1
         },
         {
           "name": "Green beans",
-          "size": "1 ziplock bag",
+          "size": "bag",
           "quantity": 1
         },
         {
           "name": "Tomatoes",
-          "size": "3 packages/items",
+          "size": "1 quart",
           "quantity": 3
         },
         {
           "name": "Roasted tomatoes",
-          "size": "1 package",
+          "size": "1 quart",
           "quantity": 1
         },
         {
           "name": "Beets",
-          "size": "1 item/package",
+          "size": "1 lb",
           "quantity": 1
         },
         {
@@ -367,27 +377,27 @@
       "items": [
         {
           "name": "Pizza dough",
-          "size": "1",
-          "quantity": 1
+          "size": "13.5 oz.",
+          "quantity": 0
         },
         {
           "name": "Fruitcake",
-          "size": "1",
+          "size": "small loaf",
           "quantity": 1
         },
         {
           "name": "Small zucchini bread",
-          "size": "2 loaves",
+          "size": "12 oz.",
           "quantity": 2
         },
         {
           "name": "Large zucchini bread",
-          "size": "1 loaf",
+          "size": "1.5 lb.",
           "quantity": 1
         },
         {
           "name": "German stollen bread",
-          "size": "6 large and 1 small",
+          "size": "medium",
           "quantity": 7
         }
       ]
@@ -397,10 +407,14 @@
       "items": [
         {
           "name": "Salami",
-          "size": "1 package",
+          "size": "1 lb.",
           "quantity": 1
         }
       ]
+    },
+    {
+      "category": "0",
+      "items": []
     }
   ],
   "notes": [

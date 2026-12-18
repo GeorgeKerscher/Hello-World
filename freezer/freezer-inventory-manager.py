@@ -11,8 +11,10 @@ import shutil
 from datetime import datetime
 from pathlib import Path
 
-DEFAULT_FILE = Path(__file__).with_name("corrected_freezer_inventory.json")
-REPORT_FILE = Path(__file__).with_name("freezer_inventory_report.txt")
+DEFAULT_FILE = Path(r"C:\Users\kersc\OneDrive\George-files\corrected_freezer_inventory.json")
+REPORT_FILE = Path(
+    r"C:\Users\kersc\OneDrive\Documents\Git\Hello-World\freezer\freezer_inventory_report.txt"
+)
 
 
 def load_inventory(path=DEFAULT_FILE):
@@ -250,7 +252,7 @@ def main():
         data = load_inventory()
     except (FileNotFoundError, json.JSONDecodeError) as exc:
         print(f"Cannot open inventory: {exc}")
-        print(f"Place corrected_freezer_inventory.json in the same folder as this program.")
+        print(f"Ensure corrected_freezer_inventory.json exists at {DEFAULT_FILE}.")
         return
 
     dirty = False

@@ -8,7 +8,7 @@ Ground beef 93/7: ½ lb. (quantity: 1)
 Ground beef 85/15: 1 lb. (quantity: 5)
 Ground beef 85/15: ½ lb. (quantity: 8)
 Ground beef, 80/20: ½  lbs. (quantity: 2)
-Chuck roast: 3 lb. (quantity: 2)
+Chuck roast: 3 lb. (quantity: 3)
 beef soup bone: large (quantity: 1)
 Corned beef brisket: 3 lb. (quantity: 1)
 London Broil beef steaks: 1 lb. (quantity: 4)
@@ -16,6 +16,7 @@ Thin beef steaks: 12 oz. (quantity: 5)
 T-bone steak: large (quantity: 1)
 Sirloin tip beef roast: 3 lb. (quantity: 1)
 Beef stew meat: 1 lb. (quantity: 1)
+osso buco: 1.5 lb. (quantity: 3)
 
 Pork, Ham, Bacon, and Sausage
 -----------------------------
@@ -29,8 +30,8 @@ Small pork roasts: 2 lbs. (quantity: 2)
 Small ham slices: ½  lbs. (quantity: 3)
 Chopped ham: ½  lbs. (quantity: 1)
 Ham balls: 2 lbs. (quantity: 2)
-Bacon: 12 oz. (quantity: 12)
-Hot Italian sausage: 1 lb. (quantity: 10)
+Bacon: 12 oz. (quantity: 11)
+Hot Italian sausage: 1 lb. (quantity: 9)
 Sonnenberg Italian sausage in casings: 12 oz. (quantity: 10)
 Regular pork sausage: 1 lb. (quantity: 1)
 Polish sausage: 1 ½  lb. (quantity: 1)
@@ -53,7 +54,7 @@ Turkey and gravy frozen mixture: medium (quantity: 1)
 
 Fish
 ----
-Tilapia: 2 (quantity: 2)
+Tilapia: bag (quantity: 0)
 
 Prepared Meals, Soups, and Leftovers
 ------------------------------------
@@ -62,18 +63,19 @@ beef vegetable soup: large container (quantity: 1)
 Turkey rice soup: serves 2 (quantity: 3)
 Chile: serves 2 (quantity: 1)
 Pork and prunes :  serves 2 (quantity: 2)
-Beef burrito mix: serves 2 (quantity: 2)
+Beef burrito mix: serves 2 (quantity: 1)
 Meatballs: serves 2 (quantity: 1)
 Pea soup for dinner: serves 2 (quantity: 1)
 Sweet-and-sour pork dinner : serves 2 (quantity: 1)
 Bean soup: serves 1 (quantity: 1)
 Bean soup: serves 2 (quantity: 1)
-Lasagna soup: serves 2 (quantity: 2)
+Lasagna soup: serves 2 (quantity: 1)
 Zuppa Toscana: serves 2 (quantity: 1)
 Beef enchiladas: serves 2 (quantity: 2)
 Italian-style meatballs, store-bought: 1 package (quantity: 1)
 Ravioli soup: serves 2 (quantity: 2)
 Smoked Pulled Pork: 12 oz. (quantity: 2)
+Sweedish meatballs: for two (quantity: 1)
 
 Vegetables and Sauces
 ---------------------
@@ -87,7 +89,7 @@ Rao's sauce: 1 jar (quantity: 1)
 
 Bread, Dough, and Baked Goods
 -----------------------------
-Pizza dough: 13.5 oz. (quantity: 1)
+Pizza dough: 13.5 oz. (quantity: 0)
 Fruitcake: small loaf (quantity: 1)
 Small zucchini bread: 12 oz. (quantity: 2)
 Large zucchini bread: 1.5 lb. (quantity: 1)
@@ -104,4 +106,4 @@ Notes
 -----
 - Lemon-and-herb ricotta was excluded because it was identified for disposal rather than storage.
 
-Report generated: 2026-12-08 07:55
+Report generated: 2026-12-18 12:30

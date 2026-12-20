@@ -39,7 +39,7 @@ Corned beef bratwurst: 1 lb. (quantity: 1)
 German bratwurst: 1 lb. (quantity: 1)
 Summer sausage: 2 lb. (quantity: 1)
 Jimmy Dean's pork sausage balls: bag (quantity: 1)
-Sliced ham: 4 oz. packages (quantity: 6)
+Sliced ham: 4 oz. packages (quantity: 5)
 
 Chicken and Turkey
 ------------------
@@ -106,4 +106,4 @@ Notes
 -----
 - Lemon-and-herb ricotta was excluded because it was identified for disposal rather than storage.
 
-Report generated: 2026-12-18 12:30
+Report generated: 2026-12-18 12:55

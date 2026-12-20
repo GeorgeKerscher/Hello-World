@@ -13,7 +13,7 @@ from pathlib import Path
 
 DEFAULT_FILE = Path(r"C:\Users\kersc\OneDrive\George-files\corrected_freezer_inventory.json")
 REPORT_FILE = Path(
-    r"C:\Users\kersc\OneDrive\Documents\Git\Hello-World\freezer\freezer_inventory_report.txt"
+    r"C:\Users\kersc\OneDrive\George-files\freezer_inventory_report.txt"
 )
 
 
